@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Config PhucDZ 🔥</title>
+<style>
+  body {
+    background: radial-gradient(circle at center, #0a0a0a, #000);
+    color: #00ff99;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+  }
+  .container {
+    margin-top: 100px;
+    animation: fadeIn 1s ease-in-out;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+  }
+  input {
+    padding: 10px;
+    width: 220px;
+    border-radius: 10px;
+    border: 2px solid #00ff99;
+    background: #111;
+    color: #00ff99;
+    text-align: center;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #00ff99;
+  }
+  .menu {
+    display: none;
+    animation: slideUp 0.7s ease-in-out;
+  }
+  @keyframes slideUp {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  .btn-func {
+    margin: 10px auto;
+    display: block;
+    width: 250px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(90deg,#222,#111);
+    color: #00ff99;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn-func:hover {
+    background: linear-gradient(90deg,#00ff99,#00ccff);
+    color: #000;
+  }
+  .title {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #00ccff;
+  }
+  footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #888;
+  }
+</style>
+</head>
+<body>
+  <div class="container" id="keyPage">
+    <h2>🔒 Config PhucDZ Access</h2>
+    <input type="password" id="keyInput" placeholder="Nhập key..."><br>
+    <button onclick="checkKey()">MỞ KHÓA</button>
+    <p id="msg"></p>
+  </div>
+
+  <div class="container menu" id="menuPage">
+    <h2 class="title">⚙ Config Menu - by Phúc Phan 👑</h2>
+    <button class="btn-func" onclick="alert('Aimlock nhẹ kích hoạt ✅')">1️⃣ Aimlock (bám đầu nhẹ)</button>
+    <button class="btn-func" onclick="alert('Đang tối ưu DPI & Sensitivity ⚙️')">2️⃣ DPI & Sensitivity</button>
+    <button class="btn-func" onclick="alert('AimDrag mượt hơn 🎯')">3️⃣ AimDrag (kéo tâm mượt)</button>
+    <button class="btn-func" onclick="alert('Lock tâm ổn định 🧭')">4️⃣ Lock Tâm</button>
+    <button class="btn-func" onclick="alert('Dọn RAM hoàn tất 🧹')">5️⃣ Optimize RAM</button>
+    <button class="btn-func" onclick="alert('Booster Config đang bật 🚀')">6️⃣ Booster Config</button>
+    <button class="btn-func" onclick="alert('FPS Unlock thành công ⚡')">7️⃣ FPS Unlock</button>
+    <button class="btn-func" onclick="alert('Touch được tối ưu 💡')">8️⃣ Touch Optimize</button>
+    <button class="btn-func" onclick="alert('Đồ họa được tối ưu 🧠')">9️⃣ Graphic Optimizer</button>
+    <button class="btn-func" onclick="alert('Config by Phúc Phan 👑')">🔟 Giới thiệu</button>
+    <footer>✨ Config PhucDZ WebUI • Code by Phúc Phan</footer>
+  </div>
+
+<script>
+function checkKey() {
+  const key = document.getElementById("keyInput").value;
+  const msg = document.getElementById("msg");
+  if (key === "phucdz123") {
+    document.getElementById("keyPage").style.display = "none";
+    document.getElementById("menuPage").style.display = "block";
+  } else {
+    msg.style.color = "red";
+    msg.innerText = "❌ Key sai rồi!";
+  }
+}
+</script>
+</body>
+</html>
